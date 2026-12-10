@@ -1,6 +1,3 @@
-/* Bhaunk Café: staff.js
-   Staff page: log in, mark items sold out / available, and update order status.
-   Everything talks to the Google Apps Script backend (backend/Code.gs) with one function: call(). */
 (function () {
   'use strict';
   var URL = (window.BHAUNK_CONFIG || {}).backendUrl || '';
@@ -13,7 +10,6 @@
 
   function say(text, kind) { var m = $('msg'); m.textContent = text || ''; m.dataset.kind = kind || ''; m.hidden = !text; }
 
-  // one function for every request to the backend
   function call(body) {
     body.token = token;
     return fetch(URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
