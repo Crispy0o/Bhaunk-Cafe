@@ -1,6 +1,3 @@
-/* Bhaunk Café: menu.js
-   Switches between the Drinks and Bakes lists on the home page.
-   Without JavaScript both lists simply show one after the other. */
 (function () {
   'use strict';
   var tabs = document.querySelector('.menu-tabs');
@@ -18,6 +15,6 @@
     if (button) show(button.dataset.show);
   });
 
-  tabs.hidden = false;          // the buttons only appear when JavaScript works
+  tabs.hidden = false;          
   show(buttons[0].dataset.show);
 })();
